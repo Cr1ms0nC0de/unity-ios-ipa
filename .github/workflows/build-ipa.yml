@@ -22,6 +22,8 @@ jobs:
 
       - name: Compile app without code signing
         run: |
+          chmod +x *.sh || true
+          find . -maxdepth 3 -name "*.sh" -exec chmod +x {} + 2>/dev/null || true
           if [ -d "Unity-iPhone.xcworkspace" ]; then
             xcodebuild -workspace Unity-iPhone.xcworkspace \
               -scheme Unity-iPhone \
