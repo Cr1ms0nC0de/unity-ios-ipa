@@ -111,6 +111,7 @@
 		9F663AA99BF011B867E22F34 /* UnityViewControllerListener.h in Headers */ = {isa = PBXBuildFile; fileRef = DEE771C3E5C50BFE1CC0E1B7 /* UnityViewControllerListener.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		A0289E65B28D0F1FCE1AAE9C /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 60C87A34237BDAAD4758D5B4 /* AVFoundation.framework */; };
 		A2DA744A04AAF5E04726BB28 /* UnityAppController+UnityInterface.h in Headers */ = {isa = PBXBuildFile; fileRef = 107ED7BB920065C4558EECC2 /* UnityAppController+UnityInterface.h */; };
+		A5244389876D4875319A7E9C /* ARReferenceImages.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BD644134B59D1934BB5DD2B2 /* ARReferenceImages.xcassets */; };
 		A5C000FC7C551667F37C1347 /* CoreText.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5201A6004A8A0023F5541676 /* CoreText.framework */; };
 		A7DB3A6F75E10B1E35E6ED05 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D30AB110D05D00D00671497 /* Foundation.framework */; };
 		ABDDC050A0AE51C5BEEC1AD4 /* Vector3.h in Headers */ = {isa = PBXBuildFile; fileRef = 6AF8AA0F87DF629F3B65CCB8 /* Vector3.h */; };
@@ -690,6 +691,7 @@
 		BCCBE8BB53DF66DDE68F8E41 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
 		BCD81C2007B221D87BCD4BD1 /* GenericMethods__22.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = GenericMethods__22.cpp; path = Il2CppOutputProject/Source/il2cppOutput/GenericMethods__22.cpp; sourceTree = SOURCE_ROOT; };
 		BD54E96698396A5E752F9571 /* Generics__20.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Generics__20.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Generics__20.cpp; sourceTree = SOURCE_ROOT; };
+		BD644134B59D1934BB5DD2B2 /* ARReferenceImages.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = ARReferenceImages.xcassets; path = "Unity-iPhone/ARReferenceImages.xcassets"; sourceTree = SOURCE_ROOT; };
 		BE63CAD95D7EC6423E9F9C57 /* Unity.RenderPipelines.Core.Runtime__6.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Unity.RenderPipelines.Core.Runtime__6.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Unity.RenderPipelines.Core.Runtime__6.cpp; sourceTree = SOURCE_ROOT; };
 		BF026C43C97DF354A316F9F4 /* Generics__12.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Generics__12.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Generics__12.cpp; sourceTree = SOURCE_ROOT; };
 		BF662D6C576398F66BA53858 /* Unity.RenderPipelines.Universal.Runtime__2.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; name = Unity.RenderPipelines.Universal.Runtime__2.cpp; path = Il2CppOutputProject/Source/il2cppOutput/Unity.RenderPipelines.Universal.Runtime__2.cpp; sourceTree = SOURCE_ROOT; };
@@ -942,6 +944,14 @@
 			path = Il2CppOutputProject;
 			sourceTree = "<group>";
 		};
+		08E443E089A1A1F646A0667C /* Unity-iPhone */ = {
+			isa = PBXGroup;
+			children = (
+				BD644134B59D1934BB5DD2B2 /* ARReferenceImages.xcassets */,
+			);
+			path = "Unity-iPhone";
+			sourceTree = "<group>";
+		};
 		0DB64C2E13F03F7FFEA29216 /* com.unity.inputsystem */ = {
 			isa = PBXGroup;
 			children = (
@@ -1011,6 +1021,7 @@
 				5A3A1B4C3FB1FC90023B942E /* LaunchScreen-iPhone.storyboard */,
 				1E24B93E9D27D99850693BAF /* LaunchScreen-iPhoneLandscape.png */,
 				681AA63C19788ACA381FB8C1 /* LaunchScreen-iPhonePortrait.png */,
+				08E443E089A1A1F646A0667C /* Unity-iPhone */,
 			);
 			name = CustomTemplate;
 			sourceTree = "<group>";
@@ -2031,6 +2042,7 @@
 				415674EFD2EC187355BC05B1 /* LaunchScreen-iPhoneLandscape.png in Resources */,
 				763ED5D885EABF761B2FE262 /* LaunchScreen-iPad.storyboard in Resources */,
 				D085C06443DB1B1B5C6637B6 /* LaunchScreen-iPad.png in Resources */,
+				A5244389876D4875319A7E9C /* ARReferenceImages.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -2244,7 +2256,7 @@
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -2292,7 +2304,7 @@
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -2344,7 +2356,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/$(PRODUCT_NAME_APP).app/$(PRODUCT_NAME_APP)";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -2405,7 +2417,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/$(PRODUCT_NAME_APP).app/$(PRODUCT_NAME_APP)";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -2454,7 +2466,7 @@
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				USYM_UPLOAD_AUTH_TOKEN = "";
 				USYM_UPLOAD_URL_SOURCE = "https://perf-events.cloud.unity3d.com/url";
 			};
@@ -2499,7 +2511,7 @@
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -2551,7 +2563,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/$(PRODUCT_NAME_APP).app/$(PRODUCT_NAME_APP)";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -2601,7 +2613,7 @@
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				USYM_UPLOAD_AUTH_TOKEN = "";
 				USYM_UPLOAD_URL_SOURCE = "https://perf-events.cloud.unity3d.com/url";
 			};
@@ -2646,7 +2658,7 @@
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -2698,7 +2710,7 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/$(PRODUCT_NAME_APP).app/$(PRODUCT_NAME_APP)";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -2933,7 +2945,7 @@
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -3024,7 +3036,7 @@
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -3115,7 +3127,7 @@
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -3208,7 +3220,7 @@
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				UNITY_RUNTIME_VERSION = 6000.6.0f1;
 				UNITY_SCRIPTING_BACKEND = il2cpp;
 				UNITY_TRAMPOLINE_VERSION = 1;
@@ -3258,7 +3270,7 @@
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				USYM_UPLOAD_AUTH_TOKEN = "";
 				USYM_UPLOAD_URL_SOURCE = "https://perf-events.cloud.unity3d.com/url";
 			};
@@ -3303,7 +3315,7 @@
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = iphoneos;
 				SWIFT_VERSION = 5.0;
-				UNITY_CLOUD_PROJECT_ID = "5635e023-271c-4d9b-a3b7-d33adedb33d7";
+				UNITY_CLOUD_PROJECT_ID = "";
 				USYM_UPLOAD_AUTH_TOKEN = "";
 				USYM_UPLOAD_URL_SOURCE = "https://perf-events.cloud.unity3d.com/url";
 			};
