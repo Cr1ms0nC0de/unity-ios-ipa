@@ -1,0 +1,52 @@
+name: Build Unsigned iOS IPA
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - name: Checkout exported Xcode project
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Install CocoaPods if Podfile exists
+        run: |
+          if [ -f "Podfile" ]; then
+            pod install
+          fi
+
+      - name: Compile app without code signing
+        run: |
+          if [ -d "Unity-iPhone.xcworkspace" ]; then
+            xcodebuild -workspace Unity-iPhone.xcworkspace \
+              -scheme Unity-iPhone \
+              -sdk iphoneos \
+              -configuration Release \
+              CODE_SIGNING_ALLOWED=NO \
+              -derivedDataPath build/DerivedData
+          else
+            xcodebuild -project Unity-iPhone.xcodeproj \
+              -scheme Unity-iPhone \
+              -sdk iphoneos \
+              -configuration Release \
+              CODE_SIGNING_ALLOWED=NO \
+              -derivedDataPath build/DerivedData
+          fi
+
+      - name: Package .app into unsigned .ipa
+        run: |
+          mkdir -p Payload
+          cp -r build/DerivedData/Build/Products/Release-iphoneos/*.app Payload/
+          zip -r MyUnityGame.ipa Payload
+
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: MyUnityGame-IPA
+          path: MyUnityGame.ipa
+          archive: false
