@@ -42,8 +42,11 @@ jobs:
 
       - name: Package .app into unsigned .ipa
         run: |
+          rm -rf Payload MyUnityGame.ipa
           mkdir -p Payload
           cp -r build/DerivedData/Build/Products/Release-iphoneos/*.app Payload/
+          find Payload -name "_CodeSignature" -exec rm -rf {} +
+          find Payload -name "*.framework" -exec codesign --force --sign - --timestamp=none {} +
           zip -r MyUnityGame.ipa Payload
 
       - name: Upload IPA artifact
